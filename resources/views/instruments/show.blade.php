@@ -1,7 +1,6 @@
 @extends('layouts.app')
 
 @section('content')
-    <p class="text-center text-muted small">Harga merupakan contoh untuk keperluan tugas. Sebagian gambar berupa ilustrasi alat musik.</p>
 
     <div class="row align-items-center bg-white p-5 shadow-sm">
         <div class="col-md-6 text-center">
